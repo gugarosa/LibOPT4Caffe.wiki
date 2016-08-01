@@ -8,4 +8,4 @@ In order to run both libraries together, copy <code>tools/OPT_caffe.cpp</code> o
 
  <code>caffe::ReadSolverParamsFromTextFileOrDie("include_prototxt_path_here", &solver_param);</code>
 
-* Finally, choose the suitable amount of agents, iterations and optimization paramaters values for your needs in the correspoding model file and you are ready to go. Run the desired shell script, sit down and watch your network's performance boost!
+* Finally, compile Caffe again, choose the suitable amount of agents, iterations and optimization paramaters values for your needs in the correspoding model file and you are ready to go. Run the desired shell script, sit down and watch your network's performance boost!
