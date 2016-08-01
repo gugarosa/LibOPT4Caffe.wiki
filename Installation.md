@@ -28,5 +28,7 @@ extern "C" {
 
   (Line 181) LIBRARIES += glog gflags protobuf boost_system boost_filesystem <b>opt-plus</b> m hdf5_hl hdf5
 
+* Now, choose between minimizing the loss from the training set or minimizing the loss from the validation set. If you want to only use train and test sets, replace <code>src/caffe/solver.cpp</code> into your Caffe's folder. If you want to use train, validation and test sets, replace <code>solver.cpp</code> with <code>src/caffe/solver_with_validation.cpp</code> into your Caffe's folder.
+
 
 Finally, compile LibOPT-plus and then compile Caffe. You are ready to go!
