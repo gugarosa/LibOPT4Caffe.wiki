@@ -4,8 +4,10 @@ In order to run both libraries together, copy <code>tools/OPT_caffe.cpp</code> o
 
 * Our main function is <code>train_opt</code>. It is responsible for running Caffe with an optimization technique. In this function, you need to set which optimization technique is going to be used and its corresponding model file. As we are using PSO, we used the <b>\_PSO\_</b> directive and <code>pso_model.txt</code> as its model file.
 
-* If you are using <code>OPT_caffe_with_validation</code> you also need to set a new prototxt for testing phase. In function <code>EvaluateBestNetwork</code>, input the correct prototxt, containing the paths for the full train data (train + validation) and the testing data. Remember that the initial protoxt, the one that will be loaded with the running shell script, needs to be the one containing the train data path for training step and the validation data path for testing step.
+* If you are using <code>OPT_caffe_with_validation</code> you also need to set a new prototxt for testing phase. In function <code>EvaluateBestNetwork</code>, input the correct prototxt, containing the paths for the full train data (train + validation) and the testing data. 
 
- <code>caffe::ReadSolverParamsFromTextFileOrDie("include_prototxt_path_here", &solver_param);</code>
+  <code>caffe::ReadSolverParamsFromTextFileOrDie("include_prototxt_path_here", &solver_param);</code>
+
+  Remember that the initial protoxt, the one that will be loaded with the running shell script, needs to be the one containing the train data path for training step and the validation data path for testing step.
 
 * Finally, compile Caffe again, choose the suitable amount of agents, iterations and optimization paramaters values for your needs in the correspoding model file and you are ready to go. Run the desired shell script, sit down and watch your network's performance boost!
