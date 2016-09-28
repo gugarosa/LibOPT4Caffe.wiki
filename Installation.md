@@ -8,7 +8,7 @@ Caffe: http://caffe.berkeleyvision.org/installation.html
 
 After installing both libraries, there is still the need to follow the next steps:
 
-* In order to work with C and C++ together, you need to define some directives on LibOPT-plus header files. For instance, if you are going to use PSO algorithm, you need to include the following directives on <code>common.h</code> and <code>pso.h</code>:
+* In order to work with C and C++ together, you need to define some directives on LibOPT-plus header files. For instance, if you are going to use PSO algorithm, you need to include the following directives on <code>opt.h</code> and <code>pso.h</code>:
 
   <code>\#ifdef __cplusplus
 extern "C" {
