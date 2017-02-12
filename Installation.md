@@ -24,6 +24,10 @@ extern "C" {
 
   (Line 91) LIBRARY_DIRS := $(PYTHON_LIB) /usr/local/lib /usr/lib <b>put_liboptplus_lib_path_here</b>
 
+* Configure Caffe's <code>Makefile</code> in order to include -fpermissive flag:
+
+  (Line 42) COMMON_FLAGS += -DCAFFE_VERSION=$(DYNAMIC_VERSION_MAJOR).$(DYNAMIC_VERSION_MINOR).$(DYNAMIC_VERSION_REVISION) <b>-fpermissive</b>
+
 * Configure Caffe's <code>Makefile</code> in order to include LibOPT-plus library:
 
   (Line 181) LIBRARIES += glog gflags protobuf boost_system boost_filesystem <b>opt-plus</b> m hdf5_hl hdf5
@@ -32,3 +36,5 @@ extern "C" {
 
 
 Finally, compile LibOPT-plus and then compile Caffe. You are ready to go!
+
+OBS: Note that NVCC will only compile without <b>-fpermissive</b> flag.
