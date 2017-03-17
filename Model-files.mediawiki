@@ -1,6 +1,6 @@
 This document aims at explaining the model file used for each optimization technique. Let's get started!
 
-Since all optimization techniques require the number of agents and decision variables, as well as the number of iterations for convergence, the first line of the model file is the very same one for all techniques implemented in LibOPT-plus.
+Since all optimization techniques require the number of agents and decision variables, as well as the number of iterations for convergence, the first line of the model file is the very same one for all techniques implemented in LibOPT.
 
 <ol>
 <li>'''Particle Swarm Optimization (PSO)'''. Suppose we have the following model file:</li>
